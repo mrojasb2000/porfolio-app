@@ -1,7 +1,7 @@
-import logo from '../logo.svg';
 import './Header.css';
 
-function Header() {
+// Desestructuración de propiedades
+function Header({logo}) {
     return (
         <header className='App-header'>
             <img src={logo} className='App-logo' alt='logo' />
